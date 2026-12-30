@@ -135,6 +135,6 @@ Use the actual numerical results printed by the script and the generated charts 
 This project demonstrates a basic data science workflow: data loading, inspection, cleaning, feature engineering, exploratory analysis, visualization, and exporting processed data. It provides practice in using Python libraries to identify and communicate patterns in a dataset.
 
 ### Author
-**Name:** [Your Name]  
+**Name:** [ Sarthak Thool ]  
 **Internship:** Data Science Intern — Prodigy InfoTech  
 **Task:** Task 02 — Data Cleaning and Exploratory Data Analysis
